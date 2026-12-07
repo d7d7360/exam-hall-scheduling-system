@@ -62,7 +62,7 @@ pip install openpyxl Pillow
 python main.py
 ```
 
-On Windows you can also double-click `تشغيل_البرنامج.bat`.
+On Windows you can also double-click `run.bat`.
 
 Default administrator account on first run: **admin / admin123** — change it immediately from Settings → Security.
 
